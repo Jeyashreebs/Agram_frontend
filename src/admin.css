@@ -32,10 +32,9 @@
 }
 
 .admin-brand img {
-  width: 49px;
-  height: 49px;
-  border-radius: 50%;
-  object-fit: cover;
+  width: 190px;
+  height: 110px;
+  object-fit: contain;
 }
 
 .admin-brand strong,
@@ -724,8 +723,8 @@
   }
 
   .admin-brand-sidebar img {
-    width: 40px;
-    height: 40px;
+    width: 150px;
+    height: 86px;
   }
 
   .admin-nav-label,

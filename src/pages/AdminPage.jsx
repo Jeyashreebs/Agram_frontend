@@ -253,9 +253,9 @@ function AdminPage() {
     return (
       <main className="admin-login-page">
         <section className="admin-login-card" aria-labelledby="admin-login-title">
-          <a className="admin-brand" href="/" aria-label="Hemophilia Society Dindigul home">
-            <img src="/images/hsd-logo.png" alt="" />
-            <span><strong>HEMOPHILIA SOCIETY</strong><small>DINDIGUL · ADMIN</small></span>
+          <a className="admin-brand" href="/" aria-label="LIFEORA home">
+            <img src="/images/lifeora-logo.png" alt="LIFEORA" />
+            <span><small>ADMIN PORTAL</small></span>
           </a>
           <p className="admin-eyebrow">SECURE ADMINISTRATION</p>
           <h1 id="admin-login-title">Welcome back</h1>
@@ -301,8 +301,8 @@ function AdminPage() {
     <div className="admin-layout">
       <aside className="admin-sidebar">
         <a className="admin-brand admin-brand-sidebar" href="/">
-          <img src="/images/hsd-logo.png" alt="" />
-          <span><strong>HEMOPHILIA SOCIETY</strong><small>DINDIGUL</small></span>
+          <img src="/images/lifeora-logo.png" alt="LIFEORA" />
+          <span><small>ADMIN</small></span>
         </a>
         <p className="admin-nav-label">WORKSPACE</p>
         <nav className="admin-nav" aria-label="Admin sections">
@@ -330,7 +330,7 @@ function AdminPage() {
       <div className="admin-main">
         <header className="admin-topbar">
           <div>
-            <p className="admin-eyebrow">HEMOPHILIA SOCIETY DINDIGUL</p>
+            <p className="admin-eyebrow">LIFEORA ADMINISTRATION</p>
             <h1>{activeSectionLabel}</h1>
           </div>
           <div className="admin-user">

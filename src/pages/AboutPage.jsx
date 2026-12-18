@@ -44,10 +44,10 @@ function AboutPage({ content }) {
             <span className="about-route-logo-orbit" aria-hidden="true" />
             <div className="about-route-logo-card">
               <img
-                src="/images/hsd-logo.png"
+                src="/images/lifeora-logo.png"
                 alt={content.logoAlt}
-                width="260"
-                height="260"
+                width="400"
+                height="230"
               />
             </div>
             <div className="about-route-seal">

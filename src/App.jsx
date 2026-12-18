@@ -30,7 +30,7 @@ const phoneLink = "+919367712345";
 
 const aboutContent = {
   en: {
-    aboutEyebrow: "About HSD · Hemophilia Society Dindigul",
+    aboutEyebrow: "About LIFEORA · Together for a Better Life",
     brandLine: "Support and opportunity for people living with bleeding disorders.",
     aboutAction: "Learn about our work",
     whoTitle: "Who We Are",
@@ -40,7 +40,7 @@ const aboutContent = {
     exploreStory: "Read our story",
     originCaption: "2019 · The support group begins",
     communityPhotoAlt: "People coming together as a community",
-    logoAlt: "Hemophilia Society Dindigul logo",
+    logoAlt: "LIFEORA — Together for a Better Life",
     principlesLabel: "Our mission and vision",
     storyParagraphs: [
       "Hemophilia Society Dindigul (HSD) is a registered non-profit supporting people living with hemophilia and other bleeding disorders, and their families.",
@@ -121,7 +121,7 @@ const aboutContent = {
     careTagline: "Care · Support · Opportunity",
   },
   ta: {
-    aboutEyebrow: "HSD பற்றி · ஹீமோபிலியா சொசைட்டி திண்டுக்கல்",
+    aboutEyebrow: "LIFEORA பற்றி · ஒன்றாக, சிறந்த வாழ்விற்காக",
     brandLine: "இரத்தப்போக்கு குறைபாடுகளுடன் வாழ்பவர்களுக்கு ஆதரவும் வாய்ப்பும்.",
     aboutAction: "எங்கள் பணியை அறியுங்கள்",
     whoTitle: "நாங்கள் யார்",
@@ -131,7 +131,7 @@ const aboutContent = {
     exploreStory: "எங்கள் கதையைப் படியுங்கள்",
     originCaption: "2019 · ஆதரவு குழுவின் தொடக்கம்",
     communityPhotoAlt: "சமூகமாக ஒன்றிணைந்துள்ள மக்கள்",
-    logoAlt: "ஹீமோபிலியா சொசைட்டி திண்டுக்கல் சின்னம்",
+    logoAlt: "LIFEORA — ஒன்றாக, சிறந்த வாழ்விற்காக",
     principlesLabel: "எங்கள் நோக்கமும் தொலைநோக்கும்",
     storyParagraphs: [
       "ஹீமோபிலியா சொசைட்டி திண்டுக்கல் (HSD), ஹீமோபிலியா மற்றும் பிற இரத்தப்போக்கு குறைபாடுகளுடன் வாழ்பவர்களுக்கும் அவர்களது குடும்பங்களுக்கும் ஆதரவு அளிக்கும் பதிவு செய்யப்பட்ட இலாப நோக்கமற்ற அமைப்பு.",
@@ -414,8 +414,8 @@ const navTargets = ["home", "about", "hemophilia", "services", "events", "galler
 
 function LogoMark() {
   return (
-    <span className="brand-mark" aria-hidden="true">
-      <img src="/images/hsd-logo.png" alt="" />
+    <span className="brand-mark">
+      <img src="/images/lifeora-logo.png" alt="LIFEORA — Together for a Better Life" />
     </span>
   );
 }
@@ -556,13 +556,8 @@ function App() {
 
       <header className="site-header">
         <div className="site-container header-inner">
-          <Link className="brand" to="/" onClick={closeMenu} aria-label="Hemophilia Society Dindigul home">
+          <Link className="brand" to="/" onClick={closeMenu} aria-label="LIFEORA home">
             <LogoMark />
-            <span className="brand-copy">
-              <span className="brand-name">HEMOPHILIA SOCIETY</span>
-              <span className="brand-place">DINDIGUL</span>
-              <span className="brand-tagline">{t.tagline}</span>
-            </span>
           </Link>
 
           <button
@@ -652,7 +647,7 @@ function App() {
                   <span className="hero-note-icon"><HeartHandshake size={20} aria-hidden="true" /></span>
                   <span>
                     <strong>{t.communityNote}</strong>
-                    <small>Hemophilia Society Dindigul</small>
+                    <small>LIFEORA</small>
                   </span>
                 </div>
                 <div className="hero-orbit" aria-hidden="true" />
@@ -687,8 +682,8 @@ function App() {
           <div className="site-container about-teaser-grid">
             <div className="about-teaser-visual">
               <img
-                src="/images/hsd-logo.png"
-                alt="Hemophilia Society Dindigul logo"
+                src="/images/lifeora-logo.png"
+                alt="LIFEORA — Together for a Better Life"
                 loading="lazy"
               />
               <span className="about-teaser-year">
@@ -967,11 +962,6 @@ function App() {
           <div className="footer-brand">
             <Link className="brand brand-footer" to="/">
               <LogoMark />
-              <span className="brand-copy">
-                <span className="brand-name">HEMOPHILIA SOCIETY</span>
-                <span className="brand-place">DINDIGUL</span>
-                <span className="brand-tagline">{t.tagline}</span>
-              </span>
             </Link>
             <p>{t.footerSummary}</p>
           </div>
@@ -1000,7 +990,7 @@ function App() {
         </div>
         <div className="footer-bottom">
           <div className="site-container footer-bottom-inner">
-            <p>© {currentYear} Hemophilia Society Dindigul</p>
+            <p>© {currentYear} LIFEORA</p>
             <span>{t.copyright}</span>
             <span className="footer-tagline">{t.tagline} <Heart size={14} fill="currentColor" aria-hidden="true" /></span>
           </div>
