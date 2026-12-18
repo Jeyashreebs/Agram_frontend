@@ -24,8 +24,8 @@ function AboutPage({ content }) {
         <div className="about-route-hero-pattern" aria-hidden="true" />
         <div className="site-container about-route-hero-main">
           <div className="about-route-hero-copy">
-            <nav className="about-breadcrumbs" aria-label="Breadcrumb">
-              <Link to="/">Home</Link>
+            <nav className="about-breadcrumbs" aria-label={content.breadcrumbLabel}>
+              <Link to="/">{content.homeLabel}</Link>
               <span aria-hidden="true">/</span>
               <span>{content.aboutEyebrow}</span>
             </nav>
@@ -36,7 +36,7 @@ function AboutPage({ content }) {
             <h1>{content.brandLine}</h1>
             <p className="about-route-summary">{content.storyParagraphs[0]}</p>
             <a className="about-route-scroll" href="#our-story">
-              Explore our story
+              {content.exploreStory}
               <ArrowDownRight size={17} aria-hidden="true" />
             </a>
           </div>
@@ -45,7 +45,7 @@ function AboutPage({ content }) {
             <div className="about-route-logo-card">
               <img
                 src="/images/hsd-logo.png"
-                alt="Hemophilia Society Dindigul logo"
+                alt={content.logoAlt}
                 width="260"
                 height="260"
               />
@@ -72,14 +72,14 @@ function AboutPage({ content }) {
             <img
               className="about-photo"
               src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1100&q=85"
-              alt="Illustrative photograph of people connecting in a community setting"
+              alt={content.communityPhotoAlt}
               loading="lazy"
             />
             <div className="photo-caption">
               <span className="photo-caption-mark">
                 <Heart size={17} fill="currentColor" aria-hidden="true" />
               </span>
-              <span>2019 · The beginning</span>
+              <span>{content.originCaption}</span>
             </div>
             <span className="about-photo-accent" aria-hidden="true" />
           </div>
@@ -94,7 +94,7 @@ function AboutPage({ content }) {
           </div>
         </section>
 
-        <section className="principles-grid" aria-label="Our mission and vision">
+        <section className="principles-grid" aria-label={content.principlesLabel}>
           {principles.map(([title, body, further, Icon], index) => (
             <article className={`principle-card principle-card-${index + 1}`} key={title}>
               <div className="principle-card-top">

@@ -4159,3 +4159,149 @@ svg {
     transition-duration: .01ms !important;
   }
 }
+
+.about-route {
+  background:
+    radial-gradient(ellipse at 86% 12%, rgb(218 191 147 / 20%), transparent 30%),
+    #f8f5ee;
+}
+
+.about-route-hero {
+  padding-top: 0;
+  color: var(--navy);
+  background:
+    linear-gradient(90deg, transparent calc(50% - 1px), rgb(16 54 106 / 5%) 50%, transparent calc(50% + 1px)),
+    #f8f5ee;
+}
+
+.about-route-hero-pattern {
+  display: none;
+}
+
+.about-route-hero-main {
+  min-height: 440px;
+  padding-block: 42px 38px;
+}
+
+.about-breadcrumbs {
+  color: #788493;
+}
+
+.about-route-kicker {
+  color: var(--red);
+}
+
+.about-route-kicker span {
+  background: var(--red);
+}
+
+.about-route-hero h1 {
+  color: var(--navy);
+  font-size: clamp(46px, 5.2vw, 68px);
+  letter-spacing: -.055em;
+  line-height: 1.04;
+}
+
+.about-route-summary {
+  color: #596777;
+}
+
+.about-route-scroll {
+  color: var(--red);
+}
+
+.about-route-scroll:hover {
+  color: var(--navy);
+}
+
+.about-route-logo-wrap {
+  width: min(100%, 360px);
+}
+
+.about-route-logo-orbit {
+  border: 1px dashed rgb(16 54 106 / 24%);
+}
+
+.about-route-logo-orbit::before {
+  border-color: #f8f5ee;
+}
+
+.about-route-logo-card {
+  width: 72%;
+  border: 10px solid #fff;
+  border-radius: 32% 68% 50% 50% / 48% 42% 58% 52%;
+  box-shadow: 0 22px 55px rgb(16 54 106 / 16%);
+  transform: rotate(-4deg);
+}
+
+.about-route-seal {
+  right: -1%;
+  bottom: 12%;
+  border-color: #e8dfd1;
+  background: #fffdf8;
+}
+
+.about-route-stats {
+  border-top-color: #e3dacd;
+}
+
+.about-route-stat + .about-route-stat {
+  border-left-color: #e3dacd;
+}
+
+.about-route-stat strong {
+  color: var(--red);
+}
+
+.about-route-stat span {
+  color: #647181;
+}
+
+.about-route .about-page {
+  padding-block: 78px 96px;
+}
+
+@media (max-width: 860px) {
+  .about-route-hero-main {
+    min-height: 360px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-route-hero {
+    background: #f8f5ee;
+  }
+
+  .about-route-hero-main {
+    min-height: 0;
+    padding-block: 24px;
+  }
+
+  .about-route-hero h1 {
+    font-size: clamp(38px, 10vw, 48px);
+  }
+
+  .about-route-logo-wrap {
+    width: min(62vw, 220px);
+  }
+
+  .about-route-logo-card {
+    border-width: 7px;
+  }
+
+  .about-route-seal {
+    right: -8%;
+  }
+
+  .about-route-stats {
+    border-top-color: #e3dacd;
+  }
+
+  .about-route-stat:nth-child(n + 3) {
+    border-top-color: #e3dacd;
+  }
+
+  .about-route .about-page {
+    padding-block: 48px 65px;
+  }
+}
