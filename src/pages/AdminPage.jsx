@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import {
-  ArrowDownRight,
+  ArrowLeft,
   ArrowRight,
   Check,
   ClipboardList,
@@ -289,7 +289,7 @@ function AdminPage() {
               <ArrowRight size={17} aria-hidden="true" />
             </button>
           </form>
-          <a className="admin-home-link" href="/">Return to public website <ArrowDownRight size={15} /></a>
+          <a className="admin-home-link" href="/"><ArrowLeft size={15} aria-hidden="true" /> Back to website</a>
         </section>
       </main>
     );
@@ -334,6 +334,10 @@ function AdminPage() {
             <h1>{activeSectionLabel}</h1>
           </div>
           <div className="admin-user">
+            <a className="admin-back-link" href="/">
+              <ArrowLeft size={16} aria-hidden="true" />
+              <span>Back to website</span>
+            </a>
             <span className="admin-user-avatar">{admin.name.slice(0, 1).toUpperCase()}</span>
             <span className="admin-user-name">{admin.name}</span>
             <button type="button" className="admin-logout-button" onClick={signOut}>
